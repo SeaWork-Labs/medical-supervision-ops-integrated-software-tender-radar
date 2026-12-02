@@ -1,0 +1,19 @@
+display_name: "医疗监管运维一体化软件招投标商机雷达"
+display_name_en: "Medical Supervision Ops Integrated Software Tender Radar"
+short_description: "发现医疗监管运维一体化软件招投标线索，核验监管模块与运维交付"
+description: "查询各级卫生健康主管部门、卫生监督执法机构、医联体医共体与医疗机构的医疗监管运维一体化软件采购、中标及采购意向公告，覆盖医疗服务与依法执业监管、诊疗行为与处方监管、医疗质量安全监管、卫生监督执法与办案、双随机一公开与信用监管、非现场监管与预警、医疗废物与放射卫生及传染病防治监督、数据上报共享与监管分析，含监管平台与运维一体化交付、平台新建与升级改造、信创适配、驻场与年度运维、接口与数据报送维护；功能模块、监管对象范围、数据来源与对接系统、点位与账号数量、服务级别与响应时限以公告及采购文件原文为准，不预设配置。默认全国近30个自然日第1页，分析默认近6个月有限样本。区分监管平台整体建设、监管与运维一体化交付、运维与专项服务三类；医院内部业务系统、医保基金监管、食品安全监管、通用IT运维外包、设备与耗材采购不自动纳入。不评价执业行为定性与处罚结论，不索取患者与举报人信息、案卷内容。关键词命中不等于确定商机或投标资格。"
+default_prompt: "使用 $medical-supervision-ops-integrated-software-tender-radar 查找医疗监管运维一体化软件招投标商机，并依据公告核验医疗服务与依法执业监管、执法办案、双随机一公开、非现场监管、监管平台与运维一体化交付、服务级别及信创与等保要求。"
+examples_zh:
+  - "查全国近30天医疗监管运维一体化软件采购公告，先看第1页。"
+  - "核验这份招标是否明确写出医疗服务与依法执业监管、执法办案、双随机一公开、非现场监管、监管平台与运维一体化交付、服务级别及信创与等保要求。"
+  - "分析近6个月医疗监管平台招投标公告的地区分布，区分监管平台整体建设、监管与运维一体化交付、运维与专项服务，说明样本范围与限制。"
+examples_en:
+  - "Find medical supervision and operations integrated software procurement notices nationwide from the last 30 days and show the first page."
+  - "Verify whether this tender states practice licensing and service supervision, case handling, random checks, off-site monitoring, platform-plus-operations delivery, service levels, and localization and security compliance requirements."
+  - "Analyze the regional distribution of medical supervision platform tenders over the last six months, separating platform builds, integrated delivery and operations services, and state the sample limits."
+interface:
+  display_name: "医疗监管运维一体化软件招投标商机雷达"
+  short_description: "发现医疗监管运维一体化软件招投标线索，核验监管模块与运维交付"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $medical-supervision-ops-integrated-software-tender-radar 查找并核验医疗监管运维一体化软件招投标商机。"
